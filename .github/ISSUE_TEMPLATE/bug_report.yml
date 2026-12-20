@@ -1,0 +1,60 @@
+name: 🐛 Bug 反馈
+description: 软件用着有问题？告诉我，有质量的反馈免费加 30 天时长
+title: "【Bug】"
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ## 感谢反馈！
+        提 Bug 免费加 **30 天** 时长。**请在下面填上你的注册邮箱**，我后台看到就给你加。
+  - type: input
+    id: email
+    attributes:
+      label: 注册邮箱
+      description: 用于加时长（标题也可以写，但这里填更清楚）
+      placeholder: xxx@qq.com
+    validations:
+      required: true
+  - type: dropdown
+    id: platform
+    attributes:
+      label: 哪个平台
+      options:
+        - 抖店
+        - 快手小店
+        - 拼多多
+        - 微信小店
+        - 淘宝 / 千牛
+        - 闲鱼
+        - 京东
+        - 软件本身（与平台无关）
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: 发生了什么
+      description: 你做了什么操作？期望是什么？实际发生了什么？
+      placeholder: |
+        操作：...
+        期望：...
+        实际：...
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: 截图或日志
+      description: 日志在 `%APPDATA%\聚店AI客服聚合\logs\main-console.log`，可以直接拖进来
+      placeholder: 拖入截图或粘贴日志
+    validations:
+      required: false
+  - type: input
+    id: version
+    attributes:
+      label: 软件版本
+      description: 在「账号」页面能看到，或者看安装包版本
+      placeholder: 1.3.4
+    validations:
+      required: false

@@ -1,0 +1,34 @@
+name: 💡 功能建议
+description: 想要什么功能？被采纳免费加 30 天时长
+title: "【建议】"
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ## 谢谢建议！
+        被采纳的功能建议免费加 **30 天** 时长。**请在下面填上你的注册邮箱**。
+  - type: input
+    id: email
+    attributes:
+      label: 注册邮箱
+      description: 用于加时长
+      placeholder: xxx@qq.com
+    validations:
+      required: true
+  - type: textarea
+    id: scenario
+    attributes:
+      label: 你的场景
+      description: 你在做什么的时候需要这个功能？
+      placeholder: 我开的是抖店，每次遇到 XXX 情况，现在要手动……
+    validations:
+      required: true
+  - type: textarea
+    id: want
+    attributes:
+      label: 你希望它怎么做
+      description: 尽量具体
+      placeholder: 希望能自动……
+    validations:
+      required: true

@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 📥 下载软件
+    url: http://8.134.177.47:8328/download/Judian-AI-Setup.exe
+    about: 下载聚店 AI 客服 Windows 安装包
+  - name: 📖 功能说明
+    url: https://github.com/Judian-AI/judian-ai-kefu/blob/main/docs/FEATURES.md
+    about: 查看完整功能清单

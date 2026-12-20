@@ -1,0 +1,36 @@
+name: 🎁 领取加时长
+description: 从仓库来的用户免费加时长，填邮箱即可
+title: "【加时长】"
+labels: ["bonus"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ## 领取免费时长
+        谢谢从 GitHub 找到我们！填上你的注册邮箱，我后台看到就给你加。
+  - type: input
+    id: email
+    attributes:
+      label: 注册邮箱
+      description: 必须是你在软件里注册时用的邮箱
+      placeholder: xxx@qq.com
+    validations:
+      required: true
+  - type: dropdown
+    id: what
+    attributes:
+      label: 你做了什么
+      options:
+        - 刚注册，来报到
+        - 提了 Bug 反馈
+        - 提了功能建议
+        - 分享使用经验
+    validations:
+      required: true
+  - type: textarea
+    id: more
+    attributes:
+      label: 补充说明（可选）
+      placeholder: 比如你的店铺类型、遇到的问题
+    validations:
+      required: false
