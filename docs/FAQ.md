@@ -54,7 +54,7 @@ Windows 10 / 11（64 位），安装包约 204 MB。目前不支持 Mac / Linux�
 
 **先确认「AI 设置」里的密钥和模型可用。** 学习要用 AI 提炼内容，没配好 AI 会学不出内容。
 
-如果配好了还学不出，看日志：`%APPDATA%\聚店AI客服聚合\logs\main-console.log`，或者去 [Issues](https://github.com/a907261404-cpu/judian-ai-kefu/issues) 反馈。
+如果配好了还学不出，看日志：`%APPDATA%\聚店AI客服聚合\logs\main-console.log`，或者去 [Issues](https://github.com/a907261404-cpu/judian-kefu/issues) 反馈。
 
 ---
 
@@ -95,7 +95,7 @@ Windows 10 / 11（64 位），安装包约 204 MB。目前不支持 Mac / Linux�
 
 ### 怎么反馈问题？
 
-去 [Issues](https://github.com/a907261404-cpu/judian-ai-kefu/issues) 发帖。
+去 [Issues](https://github.com/a907261404-cpu/judian-kefu/issues) 发帖。
 
 **提 Bug 请带上：**
 - 哪个平台、哪个店铺

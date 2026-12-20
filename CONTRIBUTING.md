@@ -14,7 +14,7 @@
 
 ## 1. 提 Bug（最有价值）
 
-在 [Issues](https://github.com/a907261404-cpu/judian-ai-kefu/issues) 发帖，带上：
+在 [Issues](https://github.com/a907261404-cpu/judian-kefu/issues) 发帖，带上：
 
 - 哪个平台（抖店 / 快手 / 拼多多 / 微信小店 / 淘宝 / 闲鱼 / 京东）
 - 你做了什么操作
