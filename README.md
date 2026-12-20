@@ -5,6 +5,10 @@
 <h1 align="center">聚店 AI 客服</h1>
 
 <p align="center">
+  <b>国内电商 AI 客服</b> · 抖店 AI 客服 · 拼多多 AI 客服 · 快手小店 AI 客服 · 微信小店 AI 客服 · 淘宝千牛 AI 客服 · 闲鱼 AI 客服
+</p>
+
+<p align="center">
   一个桌面软件，接管 <b>抖店 / 快手 / 拼多多 / 闲鱼 / 微信小店 / 淘宝千牛</b> 六个平台的客服消息。<br>
   AI 自动接待、查订单、写备注、发素材，搞不定的才推送给你。
 </p>
@@ -13,7 +17,7 @@
   <a href="#-下载"><b>立即下载（Windows）</b></a> ·
   <a href="#-开源仓库福利免费领一个月"><b>仓库福利：免费领一个月</b></a> ·
   <a href="#-联系与推广合作"><b>联系开发者 QQ 907261404</b></a> ·
-  <a href="https://github.com/Judian-AI/judian-ai-kefu/issues"><b>反馈问题</b></a>
+  <a href="https://github.com/a907261404-cpu/judian-ai-kefu/issues"><b>反馈问题</b></a>
 </p>
 
 > **本仓库不开源。** 这里只做产品介绍、下载指引、功能文档和问题反馈。
@@ -79,7 +83,7 @@
 1. 先[下载安装](#-下载)并注册账号（邮箱就行）
 2. 试用 7 天，或者直接来领
 3. **两种方式都行：**
-   - 在 [Issues](https://github.com/Judian-AI/judian-ai-kefu/issues) 发帖，标题写你的注册邮箱（如 `【领一个月】xxx@qq.com`）
+   - 在 [Issues](https://github.com/a907261404-cpu/judian-ai-kefu/issues) 发帖，标题写你的注册邮箱（如 `【领一个月】xxx@qq.com`）
    - 或者直接加开发者 QQ：**907261404**（备注「聚店」）
 4. 后台看到就给你加
 
@@ -149,7 +153,7 @@
 
 ## 🐛 反馈问题
 
-用着有任何问题、或者想要什么功能，直接去 [Issues](https://github.com/Judian-AI/judian-ai-kefu/issues) 说。
+用着有任何问题、或者想要什么功能，直接去 [Issues](https://github.com/a907261404-cpu/judian-ai-kefu/issues) 说。
 
 **提 Bug 请带上：**
 - 哪个平台、哪个店铺
