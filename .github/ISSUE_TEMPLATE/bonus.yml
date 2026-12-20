@@ -1,13 +1,14 @@
-name: 🎁 领取加时长
-description: 从仓库来的用户免费加时长，填邮箱即可
-title: "【加时长】"
+name: 🎁 免费领一个月
+description: 7 天试用用完了？填注册邮箱免费再领一个月；也可以加开发者 QQ 907261404
+title: "【领一个月】"
 labels: ["bonus"]
 body:
   - type: markdown
     attributes:
       value: |
-        ## 领取免费时长
-        谢谢从 GitHub 找到我们！填上你的注册邮箱，我后台看到就给你加。
+        ## 免费领一个月
+        注册送 7 天试用。**7 天用完了，在这里填邮箱免费再领一个月。**
+        也可以直接加开发者 QQ：**907261404**（备注「聚店」）。
   - type: input
     id: email
     attributes:
@@ -19,18 +20,19 @@ body:
   - type: dropdown
     id: what
     attributes:
-      label: 你做了什么
+      label: 你现在的情况
       options:
-        - 刚注册，来报到
+        - 7 天试用用完了，来领一个月
+        - 刚注册，先来报到
         - 提了 Bug 反馈
         - 提了功能建议
-        - 分享使用经验
+        - 想聊推广合作
     validations:
       required: true
   - type: textarea
     id: more
     attributes:
       label: 补充说明（可选）
-      placeholder: 比如你的店铺类型、遇到的问题
+      placeholder: 比如你的店铺类型、遇到的问题、想聊的合作方向
     validations:
       required: false
