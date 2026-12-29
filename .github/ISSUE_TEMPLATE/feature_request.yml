@@ -7,15 +7,7 @@ body:
     attributes:
       value: |
         ## 谢谢建议！
-        被采纳的功能建议免费加 **30 天** 时长。**请在下面填上你的注册邮箱**。
-  - type: input
-    id: email
-    attributes:
-      label: 注册邮箱
-      description: 用于加时长
-      placeholder: xxx@qq.com
-    validations:
-      required: true
+        公开反馈请隐去账号、买家信息和密钥。申请试用时长时，请将 Issue 链接私发给开发者 QQ 907261404。
   - type: textarea
     id: scenario
     attributes:

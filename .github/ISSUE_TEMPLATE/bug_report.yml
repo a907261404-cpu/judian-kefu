@@ -7,15 +7,7 @@ body:
     attributes:
       value: |
         ## 感谢反馈！
-        提 Bug 免费加 **30 天** 时长。**请在下面填上你的注册邮箱**，我后台看到就给你加。
-  - type: input
-    id: email
-    attributes:
-      label: 注册邮箱
-      description: 用于加时长（标题也可以写，但这里填更清楚）
-      placeholder: xxx@qq.com
-    validations:
-      required: true
+        公开反馈请隐去账号、买家信息和密钥。申请试用时长时，请将 Issue 链接私发给开发者 QQ 907261404。
   - type: dropdown
     id: platform
     attributes:
@@ -46,8 +38,8 @@ body:
     id: logs
     attributes:
       label: 截图或日志
-      description: 日志在 `%APPDATA%\聚店AI客服聚合\logs\main-console.log`，可以直接拖进来
-      placeholder: 拖入截图或粘贴日志
+      description: 只提供已打码的截图或相关报错片段，切勿上传完整日志或配置文件。
+      placeholder: 附已打码的截图或报错片段
     validations:
       required: false
   - type: input
@@ -55,6 +47,6 @@ body:
     attributes:
       label: 软件版本
       description: 在「账号」页面能看到，或者看安装包版本
-      placeholder: 1.3.4
+      placeholder: 1.3.8
     validations:
       required: false

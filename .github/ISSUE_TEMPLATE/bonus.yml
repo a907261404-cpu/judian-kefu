@@ -1,5 +1,5 @@
 name: 🎁 免费领一个月
-description: 7 天试用用完了？填注册邮箱免费再领一个月；也可以加开发者 QQ 907261404
+description: 7 天试用用完了？申请额外 30 天试用；也可以加开发者 QQ 907261404
 title: "【领一个月】"
 labels: ["bonus"]
 body:
@@ -7,16 +7,7 @@ body:
     attributes:
       value: |
         ## 免费领一个月
-        注册送 7 天试用。**7 天用完了，在这里填邮箱免费再领一个月。**
-        也可以直接加开发者 QQ：**907261404**（备注「聚店」）。
-  - type: input
-    id: email
-    attributes:
-      label: 注册邮箱
-      description: 必须是你在软件里注册时用的邮箱
-      placeholder: xxx@qq.com
-    validations:
-      required: true
+        公开反馈请隐去账号、买家信息和密钥。申请试用时长时，请将 Issue 链接私发给开发者 QQ 907261404。
   - type: dropdown
     id: what
     attributes:
